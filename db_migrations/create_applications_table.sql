@@ -1,0 +1,32 @@
+-- Run this SQL in your MySQL to create the applications table
+
+CREATE TABLE IF NOT EXISTS `applications` (
+  `applicationid` INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  `district` VARCHAR(191) NOT NULL,
+  `registrationid` VARCHAR(191) DEFAULT NULL,
+  `name` VARCHAR(255) DEFAULT NULL,
+  `fname` VARCHAR(255) DEFAULT NULL,
+  `sex` VARCHAR(10) DEFAULT NULL,
+  `address` TEXT DEFAULT NULL,
+  `coachingcenter` TEXT DEFAULT NULL,
+  `block` VARCHAR(255) DEFAULT NULL,
+  `unit` VARCHAR(255) DEFAULT NULL,
+  `dob` DATE DEFAULT NULL,
+  `qualification` VARCHAR(255) DEFAULT NULL,
+  `subject` VARCHAR(255) DEFAULT NULL,
+  `mobile` VARCHAR(50) DEFAULT NULL,
+  `bloodgroup` VARCHAR(20) DEFAULT NULL,
+  `experience` VARCHAR(50) DEFAULT NULL,
+  `email` VARCHAR(255) DEFAULT NULL,
+  `eshramno` VARCHAR(100) DEFAULT NULL,
+  `aadharno` VARCHAR(100) DEFAULT NULL,
+  `aadharcard` VARCHAR(255) DEFAULT NULL,
+  `photo` VARCHAR(255) DEFAULT NULL,
+  `payment_link_id` VARCHAR(128) DEFAULT NULL,
+  `payment_success` TINYINT(1) DEFAULT 0,
+  `status` VARCHAR(50) DEFAULT 'pending',
+  `created_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  `updated_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (`applicationid`),
+  INDEX `idx_registration_district` (`registrationid`, `district`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
