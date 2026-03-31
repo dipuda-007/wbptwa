@@ -31,7 +31,7 @@ if (session_status() === PHP_SESSION_NONE) session_start();
       <a href="index.php">Home</a>
       <a href="about.php">About Us</a>
       <a href="gallery.php">Gallery</a>
-      <a href="#notice">Notice</a>
+      <a href="notice.php">Notice</a>
       <a href="#connect">Contact</a>
     </nav>
 
